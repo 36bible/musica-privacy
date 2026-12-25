@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musica 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1b2230;
+      --muted: #5a657a;
+      --border: #e3e8f0;
+      --accent: #0d9488;
+      --code-bg: #eef2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b101d;
+        --card: #12192a;
+        --text: #edf2ff;
+        --muted: #98a4be;
+        --border: #222c44;
+        --accent: #2dd4bf;
+        --code-bg: #1a243b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.3;
+    }
+    .meta {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      color: var(--accent);
+    }
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 15px;
+    }
+    p, li { font-size: 15px; }
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 22px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-all;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 32px 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Musica 隐私政策 / Privacy Policy</h1>
+    <p class="meta">生效日期 / Effective Date: 2026-12-25 · 最后更新 / Last Updated: 2026-12-25</p>
+
+    <section lang="zh-CN">
+      <h2>中文说明</h2>
+      <p>
+        <strong>Musica</strong> 是一款运行在用户本地电脑上的个人 Windows 桌面音乐播放器，仅用于管理本地曲库并通过用户自己的 Google Drive 账号同步音频和歌词原文件。Musica 没有开发者运营的后台服务器。
+      </p>
+
+      <h3>1. 请求的 Google 权限范围及用途</h3>
+      <ul>
+        <li>
+          <code>https://www.googleapis.com/auth/drive.file</code>：仅用于访问 Musica 在用户 Google Drive 中创建或管理的同步文件夹（默认名为 <code>Musica</code>）以及其中的音频（如 MP3、MP4、FLAC、M4A、WAV 等）、同名歌词（<code>.lrc</code>）和同步记录文件（如 <code>Musica-deletions.json</code>）。Musica 不会访问用户云盘中的其他文件。
+        </li>
+        <li>
+          <code>https://www.googleapis.com/auth/userinfo.email</code>：仅用于在应用本地界面显示当前已连接的 Google 账号邮箱，并按账号区分本地同步状态与历史记录。
+        </li>
+      </ul>
+
+      <h3>2. 数据存储与安全</h3>
+      <ul>
+        <li>Google OAuth 授权凭证（Access Token / Refresh Token）仅保存在用户本机配置文件中，并在操作系统支持时使用系统级加密（Electron <code>safeStorage</code>）存储。</li>
+        <li>所有音乐文件、歌词文件及同步操作均在用户本机与用户自己的 Google Drive 之间直接传输，不会上传到任何第三方服务器。</li>
+        <li>本应用不收集、不分析、不出售、也不与任何第三方共享用户数据，不包含广告或跟踪分析组件。</li>
+      </ul>
+
+      <h3>3. 符合 Google API 服务用户数据政策</h3>
+      <p>
+        Musica 对从 Google API 获取的信息的使用及向其他应用的传输，均严格遵守
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>，包括其中的<strong>有限使用（Limited Use）</strong>要求。
+      </p>
+
+      <h3>4. 撤销授权与删除数据</h3>
+      <ul>
+        <li>你可以随时在 Musica 的「Google Drive 云同步」页面点击「断开连接」，应用将立即清除本机保存的 Google 授权凭证。</li>
+        <li>你也可以随时前往 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 账号安全与权限管理页</a> 撤销 Musica 的访问权限。</li>
+        <li>如需删除已同步的文件，可直接在你的 Google Drive 中删除对应文件夹或文件。</li>
+      </ul>
+
+      <h3>5. 联系方式</h3>
+      <p>如对本隐私政策有任何疑问，请通过该应用的 GitHub 账号或 Google Cloud OAuth 同意屏幕中登记的开发者联系邮箱与开发者联系。</p>
+    </section>
+
+    <hr>
+
+    <section lang="en">
+      <h2>English</h2>
+      <p>
+        <strong>Musica</strong> is a personal local Windows desktop music player. It runs entirely on the user's computer to manage a local music library and optionally synchronize original audio and lyric files with the user's own Google Drive. Musica does not operate any developer-hosted backend server.
+      </p>
+
+      <h3>1. Google OAuth Scopes Requested</h3>
+      <ul>
+        <li>
+          <code>https://www.googleapis.com/auth/drive.file</code>: Used exclusively to create, read, update, rename, and move to trash the audio files, matching <code>.lrc</code> lyric files, and sync metadata (such as <code>Musica-deletions.json</code>) inside the app-managed Google Drive folder (default: <code>Musica</code>). Musica does not access unrelated files in your Drive.
+        </li>
+        <li>
+          <code>https://www.googleapis.com/auth/userinfo.email</code>: Used solely to display the signed-in Google account email locally in the app UI and isolate sync history per account.
+        </li>
+      </ul>
+
+      <h3>2. Data Storage and Privacy</h3>
+      <ul>
+        <li>Google OAuth tokens (access token and refresh token) are stored only locally on the user's device, using OS-level encryption (Electron <code>safeStorage</code>) when available.</li>
+        <li>Files are transferred directly between the user's computer and the user's own Google Drive. No data passes through any developer or third-party server.</li>
+        <li>Musica does not collect, sell, rent, advertise with, or share any user data with third parties, and contains no analytics or tracking SDKs.</li>
+      </ul>
+
+      <h3>3. Google API Services User Data Policy</h3>
+      <p>
+        Musica's use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the <strong>Limited Use</strong> requirements.
+      </p>
+
+      <h3>4. Revoking Access and Deleting Data</h3>
+      <ul>
+        <li>You may click <strong>Disconnect</strong> in Musica's Google Drive Sync view at any time to immediately remove the locally stored OAuth tokens.</li>
+        <li>You may also revoke Musica's access at any time from <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.</li>
+        <li>You can delete synced files at any time directly from your Google Drive.</li>
+      </ul>
+
+      <h3>5. Contact</h3>
+      <p>If you have any questions about this Privacy Policy, please contact the developer via the email address listed on the Google Cloud OAuth consent screen.</p>
+    </section>
+  </main>
+</body>
+</html>
